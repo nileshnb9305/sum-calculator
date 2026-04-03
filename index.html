@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sum Calculator | Modern & Responsive</title>
+    <meta name="description" content="A professional, responsive sum calculator with dynamic input fields and real-time calculation.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <main class="calculator-card">
+            <header class="calc-header">
+                <h1>Sum Calculator</h1>
+                <p>Add multiple numbers to calculate their total instantly.</p>
+            </header>
+
+            <div id="inputs-container" class="inputs-grid">
+                <!-- Initial input fields -->
+                <div class="input-group">
+                    <label for="num-1">Number 1</label>
+                    <input type="number" id="num-1" class="calc-input" placeholder="0" step="any">
+                </div>
+                <div class="input-group">
+                    <label for="num-2">Number 2</label>
+                    <input type="number" id="num-2" class="calc-input" placeholder="0" step="any">
+                </div>
+            </div>
+
+            <div class="button-actions">
+                <button id="add-input" class="btn btn-secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    Add Number
+                </button>
+                <button id="reset-btn" class="btn btn-outline">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+                    Reset
+                </button>
+            </div>
+
+            <section class="result-section" id="result-container">
+                <div class="result-label">Total Sum</div>
+                <div id="total-result" class="result-value">0</div>
+            </section>
+
+            <div id="error-message" class="error-msg hidden">Please enter valid numbers.</div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
